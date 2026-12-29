@@ -20,19 +20,6 @@ Each code folder contains its original README where provided. See those files fo
 - Additional R and Python packages are listed in the corresponding code folder README or `requirements.txt`.
 - Input datasets are workflow-specific. Place the required input files in the working directory or update the input paths in the scripts before running them.
 
-## Reproducibility and data availability
-
-The repository contains analysis scripts and limited example/test files supplied with Code S3. It does not include all original study input data or all intermediate/final analysis outputs. Users must obtain the required study data separately where applicable.
-
-Before public release, confirm that all included example/test data may be redistributed. Do not add unpublished, confidential, or restricted datasets without authorization.
-
-## Important pre-publication checks
-
-1. **Code S1:** The supplied Python script calls `os.path.exists()` but does not import `os`. It also needs review of the multi-region input-reading logic before relying on multiple output regions. These are issues in the supplied original script; they have not been silently changed in this consolidation.
-2. **Code S2:** Confirm that the seven required GWAS CSV input files and their P-value column names match the script. Review the region coordinates and output behavior against the final analysis.
-3. **Code S3:** The included metabolomics and label CSV files are named as test data. Confirm their redistribution status and verify that the preprocessing/model workflow uses the final manuscript inputs and settings.
-4. **Code S4:** The supplied README explicitly cautions that the candidate MDI calculation should not be assumed to reproduce the original manuscript values until the preprocessing, CV definition, and MDI formula are verified. Use final, verified feature-level values for the supplementary correlation analysis.
-5. Add a repository license only after confirming the authors' rights and selecting the intended license. The supplied Code S1 README mentions MIT, but no corresponding LICENSE file was included in the archive.
 
 ## Suggested citation
 
