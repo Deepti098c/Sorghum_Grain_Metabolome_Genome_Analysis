@@ -66,4 +66,3 @@ Copy
 Edit
 # Run the script after ensuring all input files are in the working directory.
 source("regional_association_plot.R")
-This README provides a clear overview of the script's functionality, input files, and output. It ensures users understand the steps to run the script and how to interpret the results.
