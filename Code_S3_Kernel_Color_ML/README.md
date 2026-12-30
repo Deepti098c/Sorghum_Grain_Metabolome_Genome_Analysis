@@ -17,5 +17,5 @@ This repository contains a fully reproducible machine-learning pipeline for iden
 3. Run ROC analysis with `scripts/roc_analysis.R`
 4. View outputs in `results/`
 
-All methods follow the workflow described in the manuscript.
+
 
