@@ -79,11 +79,6 @@ scss
 Copy
 Edit
 [Your Name]. (2025). VCF File Filtering Script. [Link to repository or citation].
-This README file provides instructions on how to use the Python script to filter VCF files based on specified chromosomes and position ranges. Let me know if you'd like to add more details or if you need any changes!
-
-
-
-
 
 
 
