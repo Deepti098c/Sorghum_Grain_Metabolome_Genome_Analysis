@@ -76,11 +76,3 @@ calculations.
 
 Script 02 also requires the CV, Shannon, Simpson, and MDI columns to contain the
 final verified values. It matches rows by `Feature_ID`.
-
-## Data and licensing
-
-Do not commit unpublished, confidential, or restricted study data to a public
-repository. The `.gitignore` excludes `data.csv` and common generated outputs.
-
-No license is included. Add a license only after confirming that you have the
-right to distribute the code under the selected terms.
