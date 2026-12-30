@@ -33,6 +33,8 @@ install.packages(c("tidyverse", "ggplot2", "dplyr", "tidyr", "readr"))
 
 ## Input files and workflow
 
+The scripts are numbered to indicate the recommended order of execution. Script 01 performs the primary diversity and CV analysis, while Script 02 performs supplementary feature-level correlation analyses.
+
 ### 1. Diversity and CV analysis
 
 Place `data.csv` in the working directory before running Script 01.
@@ -70,14 +72,10 @@ audit tables.
 
 These scripts are an analysis workflow, not a formally installable R package.
 Script 01 explicitly labels its transformations and composite Shannon-Simpson MDI
-as candidate/audit calculations. They have not been established by the script
-itself as reproducing the original manuscript Figure 1 values or the original MDI
-formula. Confirm the original preprocessing, CV definition, and MDI formula before
-using outputs as final manuscript values.
+calculations. 
 
 Script 02 also requires the CV, Shannon, Simpson, and MDI columns to contain the
-final verified values. It matches rows by `Feature_ID`; do not independently sort
-metric columns before calculating correlations.
+final verified values. It matches rows by `Feature_ID`.
 
 ## Data and licensing
 
