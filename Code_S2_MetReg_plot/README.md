@@ -1,68 +1,70 @@
-README: Regional Association Plot Script
-Description
-This script generates a regional association plot by analyzing the association between genetic positions and P-values across seven metabolite datasets. The plot visualizes the P-values for SNPs in a specified region of chromosome 1, showing the significance of each SNP for each metabolite, with different colors and shapes representing different metabolites and P-value ranges.
+# Code S2. Regional Association Plots for Multiple Metabolites
 
-Requirements
-Before running the script, ensure you have the following R packages installed:
+## Overview
 
-ggplot2: for data visualization
-dplyr: for data manipulation
-You can install the required packages using the following commands:
+This R script generates a combined regional association plot for seven metabolite datasets. It visualizes SNP–metabolite associations across a specified genomic region on chromosome 1 using the corresponding association P-values.
 
-r
-Copy
-Edit
-install.packages("ggplot2")
-install.packages("dplyr")
-Input Files
-The script requires the following CSV files, each corresponding to a metabolite dataset:
+Different colors represent individual metabolites, while point shapes indicate categories of association significance.
 
-Kaempferol.csv
-Methoxycoumarin.csv
-Genistein.csv
-Hydroxycinnamicacid.csv
-Isorhamnetin-3-O-glucoside.csv
-Isorhamnetin-3-O-rutinoside.csv
-Quercetin-Glucoside.csv
-Each file should contain SNP data with a P_Value column. The script ensures the P-value column is named consistently for all datasets.
+## Requirements
 
-How to Use
-Prepare Input Files: Ensure the CSV files listed above are in the same directory as the script, or specify the full file path.
+R and the following packages are required:
 
-Run the Script: Execute the script in an R environment. The script will:
+- `ggplot2`
+- `dplyr`
 
-Read and combine data from the seven CSV files.
-Filter data for SNPs within a 40,000 base pair region around the specified position on chromosome 1 (from 24,432,343 to 24,452,343).
-Generate a regional association plot with the significance of SNPs visualized as -log10(P) values.
-Output: The script will generate and save the plot in two formats:
+Install the required packages using:
 
-Regional_Association_Plot_All_Metabolites.tiff (TIFF format)
-Regional_Association_Plot_All_Metabolites.svg (SVG format)
-The plot will be saved in the current working directory.
+```r
+install.packages(c("ggplot2", "dplyr"))
+```
 
-Plot Explanation
-X-axis: SNP position on chromosome 1 (in base pairs).
-Y-axis: The -log10(P) values representing the significance of each SNP.
-Color: Each metabolite is represented by a different color.
-Shape: Different shapes represent different categories of significance for the -log10(P) values, categorized as:
-0-2
-2-4
-4-6
-6-8
->8
-Example Plot Output
-The output plot will show SNPs in the specified region of chromosome 1, with each point representing a SNP's -log10(P) value for a given metabolite. The color and shape of the points indicate the metabolite and the significance of the SNP.
+## Input files
 
-Saving the Plot
-The plot will be saved automatically in two formats:
+The script requires the following seven CSV files:
 
-TIFF: Regional_Association_Plot_All_Metabolites.tiff
-SVG: Regional_Association_Plot_All_Metabolites.svg
-These files will be saved in the working directory and can be used for further analysis or publication.
+- `Kaempferol.csv`
+- `Methoxycoumarin.csv`
+- `Genistein.csv`
+- `Hydroxycinnamicacid.csv`
+- `Isorhamnetin-3-O-glucoside.csv`
+- `Isorhamnetin-3-O-rutinoside.csv`
+- `Quercetin-Glucoside.csv`
 
-Example Usage
-r
-Copy
-Edit
-# Run the script after ensuring all input files are in the working directory.
-source("regional_association_plot.R")
+Each file should contain SNP association results, including a `P_Value` column. The script standardizes the P-value column names before combining the datasets.
+
+Place all input CSV files in the working directory or update their paths in the script.
+
+## Analysis and plotting
+
+The script combines the seven metabolite association datasets and filters SNPs within the specified chromosome 1 region (24,432,343–24,452,343 bp).
+
+The regional association plot displays:
+
+- **X-axis:** SNP genomic positions (bp) on chromosome 1.
+- **Y-axis:** Association significance, expressed as −log10(P-value).
+- **Color:** Individual metabolites.
+- **Point shape:** Categories of association significance (−log10(P-value)): 0–2, 2–4, 4–6, 6–8, and greater than 8.
+
+## Usage
+
+Ensure that all seven input CSV files are available in the working directory.
+
+Run the script in R:
+
+```r
+source("Multiple_metabolites_Regional_Plots.R")
+```
+
+## Output
+
+The script generates the regional association plot in two formats:
+
+- `Regional_Association_Plot_All_Metabolites.tiff`
+- `Regional_Association_Plot_All_Metabolites.svg`
+
+Both files are saved in the current working directory.
+
+## Citation
+
+If you use this script in your research, please cite the associated sorghum grain metabolome-genome study and acknowledge the source repository.
