@@ -30,6 +30,12 @@ The `filter_large_vcf()` function extracts specified genomic regions and writes 
 - `Chr`: Chromosome name or list of chromosome names.
 - `POS`: List of genomic position ranges, specified as `(start, end)` pairs.
 - `override`: Whether existing output files can be overwritten (default: `False`).
+  
+### Important notes
+
+- Chromosome names and genomic coordinates must match the reference genome used for the analysis.
+- For multiple regions, chromosome names, position ranges, and output file names should be provided in corresponding order.
+- Ensure that the specified genomic coordinates are valid for the input VCF file.
 
 ## Example usage
 
